@@ -1,0 +1,485 @@
+.container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem 1rem;
+  min-height: 80vh;
+}
+
+.content {
+  max-width: 1200px;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2rem;
+}
+
+.leftSection {
+  flex: 1;
+  max-width: 700px;
+  text-align: left;
+}
+
+.badge {
+  position: relative;
+  display: inline-block; 
+  margin-top: 1rem;
+  margin-bottom: 1rem;
+}
+
+.image {
+  display: block;
+  width: 100%; 
+  height: auto;
+  max-width: 280px;
+}
+
+.text {
+  position: absolute;
+  top: 30%;
+  left: 8%;
+  font-size: 0.875rem;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.heading {
+  font-size: 3.5rem;
+  font-weight: 700;
+  line-height: 1.1;
+  margin: 0 0 1.5rem 0;
+  color: #000;
+}
+
+.orangeText {
+  color: var(--orange);
+  background-color: var(--light-background-color);
+}
+
+.dot {
+  height: 1em;
+  width: auto;
+  display: inline-block;
+  vertical-align: middle;
+  margin: 0 0.1em;
+}
+
+.subtitle {
+  font-size: 1.125rem;
+  color: #666;
+  margin: 0 0 2.5rem 0;
+  line-height: 1.6;
+}
+
+.ctaSection {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 3rem;
+  position: relative;
+}
+
+.leftArrow {
+  width: 60px;
+  height: auto;
+  flex-shrink: 0;
+}
+
+.rightArrow {
+  width: 120px;
+  height: auto;
+  flex-shrink: 0;
+}
+
+.playButton {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  background: #00bcd4;
+  border: none;
+  border-radius: 3px solid #333333e9; 
+  border-bottom: 5px solid #333333e2;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.3s;
+  flex-shrink: 0;
+}
+
+.playButton:hover {
+  transform: scale(1.1);
+  background: #00a5bb;
+}
+
+.watchButton {
+  padding: 1rem 2rem;
+  background: white;
+  border: 2px solid #333;
+  border-bottom: 6px solid #333; 
+  border-radius: 30px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s;
+  white-space: nowrap;
+}
+
+.watchButton:hover {
+  transform: translateY(-2px);
+}
+
+.scrollIndicator {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  font-weight: 500;
+  gap: 0.5rem;
+  font-size: 1.5rem;
+}
+
+.cursive {
+  font-family: var(--font-family-cursive);
+}
+
+.chevrons {
+  display: flex;
+  flex-direction: column;
+  gap: -8px;
+  animation: bounce 2s infinite;
+}
+
+.scroll {
+  transform: scale(0.8);
+}
+
+@keyframes bounce {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(8px);
+  }
+}
+
+.rightSection {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+.heroImage {
+  max-width: 100%;
+  height: auto;
+  min-height: 400px;
+  object-fit: contain;
+}
+
+/* Large Desktop */
+@media (max-width: 1200px) {
+  .heading {
+    font-size: 3rem;
+  }
+  
+  .leftArrow {
+    width: 50px;
+  }
+  
+  .rightArrow {
+    width: 100px;
+  }
+}
+
+/* Tablet Landscape */
+@media (max-width: 1024px) {
+  .content {
+    gap: 1.5rem;
+  }
+  
+  .heading {
+    font-size: 2.75rem;
+  }
+  
+  .subtitle {
+    font-size: 1rem;
+    margin-bottom: 2rem;
+  }
+  
+  .heroImage {
+    min-height: 350px;
+  }
+  
+  .leftArrow {
+    width: 45px;
+  }
+  
+  .rightArrow {
+    width: 90px;
+  }
+  
+  .playButton {
+    width: 55px;
+    height: 55px;
+  }
+  
+  .watchButton {
+    padding: 0.875rem 1.75rem;
+    font-size: 0.95rem;
+  }
+}
+
+/* Tablet Portrait */
+@media (max-width: 968px) {
+  .container {
+    padding: 1.5rem 1rem;
+  }
+  
+  .content {
+    flex-direction: column;
+    text-align: center;
+    gap: 2rem;
+  }
+  
+  .leftSection {
+    max-width: 100%;
+    text-align: center;
+    order: 1;
+  }
+  
+  .rightSection {
+    order: 2;
+    width: 100%;
+  }
+  
+  .badge {
+    margin: 0.5rem auto 1rem;
+  }
+  
+  .text {
+    font-size: 0.75rem;
+  }
+  
+  .heading {
+    font-size: 2.5rem;
+  }
+  
+  .ctaSection {
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+  }
+  
+  .heroImage {
+    min-height: 300px;
+    max-width: 90%;
+  }
+}
+
+/* Mobile Landscape / Small Tablet */
+@media (max-width: 768px) {
+  .heading {
+    font-size: 2.25rem;
+  }
+  
+  .subtitle {
+    font-size: 0.95rem;
+    margin-bottom: 1.5rem;
+  }
+  
+  .image {
+    max-width: 240px;
+  }
+  
+  .text {
+    font-size: 0.7rem;
+    left: 10%;
+  }
+  
+  .leftArrow {
+    width: 40px;
+  }
+  
+  .rightArrow {
+    width: 80px;
+  }
+  
+  .playButton {
+    width: 50px;
+    height: 50px;
+  }
+  
+  .playButton svg {
+    width: 20px;
+    height: 20px;
+  }
+  
+  .watchButton {
+    padding: 0.75rem 1.5rem;
+    font-size: 0.9rem;
+  }
+  
+  .scrollIndicator {
+    font-size: 1.25rem;
+  }
+  
+  .heroImage {
+    min-height: 280px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 640px) {
+  .container {
+    padding: 1rem 0.75rem;
+  }
+  
+  .heading {
+    font-size: 2rem;
+    margin-bottom: 1rem;
+  }
+  
+  .subtitle {
+    font-size: 0.875rem;
+    margin-bottom: 1.25rem;
+  }
+  
+  .image {
+    max-width: 220px;
+  }
+  
+  .text {
+    font-size: 0.65rem;
+  }
+  
+  .ctaSection {
+    gap: 0.5rem;
+    margin-bottom: 2rem;
+  }
+  
+  .leftArrow {
+    width: 35px;
+  }
+  
+  .rightArrow {
+    width: 70px;
+  }
+  
+  .playButton {
+    width: 48px;
+    height: 48px;
+  }
+  
+  .watchButton {
+    padding: 0.7rem 1.25rem;
+    font-size: 0.85rem;
+  }
+  
+  .heroImage {
+    min-height: 250px;
+  }
+}
+
+/* Small Mobile */
+@media (max-width: 480px) {
+  .heading {
+    font-size: 1.75rem;
+    line-height: 1.2;
+  }
+  
+  .subtitle {
+    font-size: 0.8rem;
+    line-height: 1.5;
+  }
+  
+  .image {
+    max-width: 200px;
+  }
+  
+  .text {
+    font-size: 0.6rem;
+    left: 12%;
+  }
+  
+  .ctaSection {
+    gap: 0.4rem;
+  }
+  
+  .leftArrow {
+    width: 30px;
+  }
+  
+  .rightArrow {
+    width: 60px;
+  }
+  
+  .playButton {
+    width: 45px;
+    height: 45px;
+  }
+  
+  .playButton svg {
+    width: 18px;
+    height: 18px;
+  }
+  
+  .watchButton {
+    padding: 0.65rem 1rem;
+    font-size: 0.8rem;
+  }
+  
+  .scrollIndicator {
+    font-size: 1.1rem;
+  }
+  
+  .scroll {
+    transform: scale(0.7);
+  }
+  
+  .heroImage {
+    min-height: 220px;
+  }
+}
+
+/* Extra Small Mobile */
+@media (max-width: 375px) {
+  .heading {
+    font-size: 1.5rem;
+  }
+  
+  .subtitle {
+    font-size: 0.75rem;
+  }
+  
+  .image {
+    max-width: 180px;
+  }
+  
+  .text {
+    font-size: 0.55rem;
+  }
+  
+  .leftArrow {
+    width: 25px;
+  }
+  
+  .rightArrow {
+    width: 50px;
+  }
+  
+  .playButton {
+    width: 42px;
+    height: 42px;
+  }
+  
+  .watchButton {
+    padding: 0.6rem 0.875rem;
+    font-size: 0.75rem;
+  }
+  
+  .heroImage {
+    min-height: 200px;
+  }
+}

@@ -1,0 +1,51 @@
+*{
+   font-family: Arial, Helvetica, sans-serif;
+}
+
+:root{
+  --font-family-cursive: "Caveat", cursive;
+  --font-optical-sizing-cursive: auto;
+  --orange :#CC6D33;
+  --light-background-color: #d988553b;
+}
+.wrapper {
+  max-width: 1200px;
+  display: flex;
+  text-align: center;
+  gap: 2rem;
+  flex-direction: column;
+  margin: 0 auto;
+  padding: 20px 40px;
+  background-color: white;
+}
+
+/* Tablet (768px and below) */
+@media (max-width: 968px) {
+  .wrapper {
+    padding: 15px 30px;
+    gap: 1.5rem;
+  }
+}
+
+/* Mobile (640px and below) */
+@media (max-width: 768px) {
+  .wrapper {
+    padding: 15px 20px;
+    gap: 1.5rem;
+  }
+}
+
+/* Small Mobile (480px and below) */
+@media (max-width: 480px) {
+  .wrapper {
+    padding: 10px 15px;
+    gap: 1rem;
+  }
+}
+
+/* Extra Small Mobile (375px and below) */
+@media (max-width: 375px) {
+  .wrapper {
+    padding: 8px 12px;
+  }
+}
